@@ -61,7 +61,7 @@ Replace the remote URL with your own repository URL. Do not commit `.env`.
 
 1. Sign in to Netlify and choose **Add new site → Import an existing project**.
 2. Connect the GitHub repository containing this project.
-3. Set the **Base directory** to `tinkering_lab/FuturePathAI` if this project remains inside the larger repository; otherwise leave it blank when this folder is the repository root.
+3. Set the **Base directory** to `FuturePathAI` when using the `Phani1610/futurepath_ai` repository, because the project files are in that subfolder. Leave it blank only if the project files are at the repository root.
 4. Set the publish directory to `.` and the functions directory to `netlify/functions` (these values are also in `netlify.toml`).
 5. Add the `GEMINI_API_KEY` environment variable in Netlify and deploy.
 6. Verify the homepage, navigation, responsive menu, theme switch, filters, quiz, education explorer and official-source links.
