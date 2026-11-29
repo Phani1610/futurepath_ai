@@ -1,0 +1,18 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const comparisons = {
+    "Diploma CSE vs Intermediate MPC": [["Typical starting point","After Class 10","After Class 10"],["Learning style","Applied, technical training","Subject-based academic study"],["Duration","Varies by diploma and state","Intermediate duration varies by board"],["Next steps","Work, apprenticeship or eligible lateral entry","Degree courses subject to eligibility"],["Fees","Institution-specific; verify official notice","Institution-specific; verify official notice"],["Trade-off","Earlier technical focus; route-specific flexibility","Broader academic options; later specialization"]],
+    "B.Tech CSE vs BCA": [["Focus","Engineering and computing foundations","Computer applications and IT"],["Duration","Often 4 years; confirm program","Often 3 or 4 years; confirm program"],["Eligibility","Institution-specific subject and exam rules","Institution-specific admission rules"],["Career directions","Software, systems, research and more","Software, IT and applications roles"],["Fees","Varies by institution","Varies by institution"],["Next study","Specializations, M.Tech, MBA or other study","Relevant postgraduate study or employment"]],
+    "B.Tech AI vs B.Sc Data Science": [["Focus","Engineering with AI specialization","Data, statistics and computational methods"],["Duration","Varies by institution","Varies by institution"],["Eligibility","Check current institution criteria","Check current institution criteria"],["Skills","Computing, mathematics and engineering","Statistics, data handling and programming"],["Career directions","AI, software and related roles","Data analysis and related roles"],["Trade-off","May provide broader engineering foundations","May emphasize data methods; curricula differ"]],
+    "AI Engineer vs Software Engineer": [["Core work","Build systems using AI techniques","Build and maintain software systems"],["Foundations","Programming, mathematics, data and ML","Programming, design, testing and systems"],["Learning","Fast-changing tools and responsible AI","Broad software practices and technologies"],["Entry routes","Multiple; role expectations vary","Multiple; employer requirements vary"],["Compensation","Varies by role, location and experience","Varies by role, location and experience"],["Trade-off","Specialized AI work can have uncertain requirements","Broad role family with many industry options"]]
+  };
+  const select = document.querySelector("[data-compare-select]");
+  const output = document.querySelector("[data-compare-results]");
+  Object.keys(comparisons).forEach(name => select.add(new Option(name, name)));
+  function render() {
+    const [left, right] = select.value.split(" vs ");
+    const rows = comparisons[select.value];
+    output.innerHTML = `<table class="compare-table"><caption class="sr-only">${FuturePath.escapeHTML(select.value)} comparison</caption><thead><tr><th scope="col">Consideration</th><th scope="col">${FuturePath.escapeHTML(left)}</th><th scope="col">${FuturePath.escapeHTML(right)}</th></tr></thead><tbody>${rows.map(([label, a, b]) => `<tr><th scope="row">${FuturePath.escapeHTML(label)}</th><td>${FuturePath.escapeHTML(a)}</td><td>${FuturePath.escapeHTML(b)}</td></tr>`).join("")}</tbody></table><p class="muted" style="margin-top:16px">This is a high-level comparison. Check current official program requirements and compare specific institutions.</p>`;
+  }
+  select.addEventListener("change", render);
+  render();
+});

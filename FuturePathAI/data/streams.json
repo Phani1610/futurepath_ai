@@ -1,0 +1,7 @@
+[
+  {"id":"mpc","name":"MPC","description":"Mathematics, Physics and Chemistry; often used for engineering and physical-science pathways."},
+  {"id":"bipc","name":"BiPC","description":"Biology, Physics and Chemistry; supports health, life-science and agriculture pathways."},
+  {"id":"mec","name":"MEC","description":"Mathematics, Economics and Commerce; supports commerce, finance and management options."},
+  {"id":"cec","name":"CEC","description":"Civics, Economics and Commerce; supports commerce, law, public affairs and management."},
+  {"id":"hec","name":"HEC","description":"History, Economics and Civics; supports humanities, law, social science and public-service interests."}
+]

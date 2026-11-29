@@ -1,0 +1,6 @@
+.quiz-shell { max-width: 760px; margin-inline: auto; }
+.progress-track { height: 9px; overflow: hidden; margin: 18px 0 28px; border-radius: 99px; background: var(--line); }
+.progress-fill { width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #315fe8, #9362ed); transition: width .25s ease; }
+.quiz-option { display: flex; align-items: center; gap: 12px; width: 100%; margin: 10px 0; padding: 15px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); color: var(--ink); text-align: left; }
+.quiz-option.selected { border-color: var(--blue); background: var(--tint); }
+.quiz-controls { display: flex; justify-content: space-between; gap: 10px; margin-top: 22px; }

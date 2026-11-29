@@ -1,0 +1,14 @@
+{
+  "name": "futurepath-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A lightweight education and career guidance platform.",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env dev-server.js",
+    "serve": "node --env-file-if-exists=.env dev-server.js",
+    "check": "node --check js/app.js && node --check js/navigation.js && node --check js/search.js && node --check js/theme.js && node --check js/home.js && node --check js/education.js && node --check js/courses.js && node --check js/careers.js && node --check js/career-gps.js && node --check js/assistant.js && node --check js/quiz.js && node --check js/compare.js && node --check js/exams.js && node --check js/scholarships.js && node --check js/colleges.js && node --check js/utils.js && node --check netlify/functions/ai-assistant.js"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}

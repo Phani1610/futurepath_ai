@@ -1,0 +1,66 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/education"
+  to = "/pages/education.html"
+  status = 200
+
+[[redirects]]
+  from = "/courses"
+  to = "/pages/courses.html"
+  status = 200
+
+[[redirects]]
+  from = "/careers"
+  to = "/pages/careers.html"
+  status = 200
+
+[[redirects]]
+  from = "/career-gps"
+  to = "/pages/career-gps.html"
+  status = 200
+
+[[redirects]]
+  from = "/ai-assistant"
+  to = "/pages/ai-assistant.html"
+  status = 200
+
+[[redirects]]
+  from = "/career-quiz"
+  to = "/pages/career-quiz.html"
+  status = 200
+
+[[redirects]]
+  from = "/compare"
+  to = "/pages/compare.html"
+  status = 200
+
+[[redirects]]
+  from = "/exams"
+  to = "/pages/exams.html"
+  status = 200
+
+[[redirects]]
+  from = "/scholarships"
+  to = "/pages/scholarships.html"
+  status = 200
+
+[[redirects]]
+  from = "/colleges"
+  to = "/pages/colleges.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/pages/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/pages/contact.html"
+  status = 200

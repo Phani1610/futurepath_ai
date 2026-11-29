@@ -1,0 +1,20 @@
+{
+  "Class 8":["Class 9","Explore interests and build study habits"],
+  "Class 9":["Class 10","Explore academic subjects and co-curricular interests"],
+  "Class 10":["Intermediate MPC","Intermediate BiPC","MEC","CEC","HEC","Diploma / Polytechnic","ITI","Vocational courses"],
+  "Intermediate MPC":["B.Tech","B.Sc","BCA","Architecture","Defence pathways","Research"],
+  "Intermediate BiPC":["MBBS","BDS","Pharmacy","Nursing","Physiotherapy","Veterinary","Agriculture","Biotechnology","Microbiology"],
+  "MEC":["B.Com","BBA","Economics","CA","CMA","Company Secretary","Law"],
+  "CEC":["B.Com","BBA","Economics","Law","Journalism","Management"],
+  "HEC":["BA","Law","Journalism","Social sciences","Public service preparation"],
+  "Diploma":["Entry-level jobs","Apprenticeships","B.Tech lateral entry where eligible","Certifications","Higher studies"],
+  "Polytechnic":["Apprenticeships","Employment","B.Tech lateral entry where eligible","Advanced diploma"],
+  "ITI":["Apprenticeships","Skilled trade roles","Trade certifications","Diploma where eligible"],
+  "Vocational":["Employment","Apprenticeships","Industry certifications","Related diploma or degree"],
+  "Undergraduate Degree":["Relevant postgraduate study","Private sector roles","Government exams","Entrepreneurship"],
+  "B.Tech":["M.Tech","MBA","Specializations","Private sector roles","Government exams","Entrepreneurship"],
+  "Postgraduate":["Research","Specialist roles","Teaching where eligible","Government exams","Entrepreneurship"],
+  "Job Seeker":["Skill development","Portfolio projects","Internships","Targeted applications"],
+  "Working Professional":["Specialization","Professional certifications","Leadership pathways","Further study"],
+  "Career Changer":["Transferable skills","Bridge courses","Portfolio projects","Entry-level transition roles"]
+}

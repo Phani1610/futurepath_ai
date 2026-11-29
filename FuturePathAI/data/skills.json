@@ -1,0 +1,9 @@
+[
+  {"id":"programming","name":"Programming fundamentals","category":"Technology","description":"Use logic, variables, functions and debugging to solve problems with code.","relatedCareers":["software-engineer","ai-engineer","data-analyst"]},
+  {"id":"python","name":"Python","category":"Technology","description":"A general-purpose language used in automation, data work and AI.","relatedCareers":["ai-engineer","data-analyst"]},
+  {"id":"statistics","name":"Statistics","category":"Analytical","description":"Reason about data, uncertainty and evidence.","relatedCareers":["data-analyst","ai-engineer","agricultural-scientist"]},
+  {"id":"communication","name":"Communication","category":"Transferable","description":"Explain ideas clearly, listen actively and adapt messages to an audience.","relatedCareers":["teacher","nurse","software-engineer"]},
+  {"id":"design-thinking","name":"Design thinking","category":"Creative","description":"Understand user needs and explore, test and improve ideas.","relatedCareers":["graphic-designer","software-engineer"]},
+  {"id":"biology","name":"Biology","category":"Science","description":"Understand living systems and their interactions.","relatedCareers":["doctor","nurse","agricultural-scientist"]},
+  {"id":"financial-literacy","name":"Financial literacy","category":"Business","description":"Understand budgeting, financial records and basic business decisions.","relatedCareers":["chartered-accountant","data-analyst"]}
+]

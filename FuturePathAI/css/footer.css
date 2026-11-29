@@ -1,0 +1,4 @@
+.site-footer { margin-top: 60px; padding: 55px 0 22px; border-top: 1px solid var(--line); background: var(--surface); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 38px; }
+.footer-links { display: grid; gap: 8px; color: var(--muted); }
+.footer-bottom { margin-top: 35px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }

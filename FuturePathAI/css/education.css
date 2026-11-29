@@ -1,0 +1,9 @@
+.pathway-layout { display: grid; grid-template-columns: minmax(230px, .7fr) 1.3fr; gap: 24px; }
+.path-steps { display: grid; gap: 10px; }
+.path-option { display: flex; width: 100%; align-items: center; gap: 12px; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); text-align: left; }
+.path-option:hover { border-color: var(--blue); transform: translateX(2px); }
+.path-option span:first-child { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; background: var(--tint); }
+.step-card { min-height: 220px; }
+.step-card h3 { font-size: 1.4rem; }
+.back-link { margin-bottom: 16px; }
+.pathway-crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }

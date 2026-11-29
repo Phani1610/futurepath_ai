@@ -1,0 +1,5 @@
+.roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; align-items: stretch; }
+.roadmap-node { position: relative; min-height: 112px; padding: 17px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); text-align: left; color: var(--ink); }
+.roadmap-node:not(:last-child)::after { position: absolute; top: 50%; right: -14px; content: "→"; color: var(--blue); font-weight: 900; }
+.roadmap-node small { display: block; margin-bottom: 9px; color: var(--blue); font-weight: 750; }
+.route-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }

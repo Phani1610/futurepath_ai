@@ -1,0 +1,6 @@
+.filter-chips { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 22px; }
+.filter-chip { padding: 8px 14px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--muted); }
+.filter-chip.active { border-color: var(--blue); background: var(--tint); color: var(--blue); }
+.detail-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.detail-item { padding: 15px; border-radius: 12px; background: var(--page); }
+.detail-item strong { display: block; margin-bottom: 5px; }

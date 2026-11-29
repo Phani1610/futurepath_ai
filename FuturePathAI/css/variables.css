@@ -1,0 +1,24 @@
+:root {
+  --page: #f7f9ff;
+  --surface: #fff;
+  --ink: #17233c;
+  --muted: #66738d;
+  --blue: #315fe8;
+  --purple: #7654e8;
+  --line: #e5eaf4;
+  --tint: #eef2ff;
+  --radius: 20px;
+  --shadow: 0 12px 34px #233c7410;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #101525;
+  --surface: #171f33;
+  --ink: #edf2ff;
+  --muted: #a6b1c8;
+  --blue: #82a2ff;
+  --purple: #b19aff;
+  --line: #2a3550;
+  --tint: #202c49;
+  --shadow: 0 12px 34px #00000030;
+}
